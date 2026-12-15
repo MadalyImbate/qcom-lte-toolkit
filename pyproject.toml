@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qcom-lte-toolkit"
+version = "0.1.0"
+description = "Beginner-friendly CLI toolkit to inspect, back up, root, and restore Qualcomm MSM8916 4G LTE USB modems (UFI/OpenStick)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "pyusb>=1.2.1",
+    "rich>=13.7.0",
+]
+
+[project.scripts]
+qcom-lte = "qcom_lte.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
